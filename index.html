@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="style.css">
+        <title>Бронювання квитків</title>
+    </head>
+    <body>
+        <a href="#main-content" class="skip-link">Перейти до основного
+            вмісту</a>
+        <header>
+            <h1>Подія року: Концерт у вашому місті!</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about-event">Про подію</a></li>
+                    <li><a href="#tickets">Квитки</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main-content">
+            <section id="about-event">
+                <h2>Про подію</h2>
+                <p>Приєднуйтесь до незабутнього концерту із зірками української
+                    сцени. Це подія, яку не можна пропустити! Насолоджуйтесь
+                    живою музикою,
+                    неймовірною атмосферою та хорошим настроєм.</p>
+                <h3>Виконавці</h3>
+                <div class="performers">
+                    <div class="performer">
+                        <img src="./pictures/notf.jpg" alt="Гурт SoundWave" />
+                        <p><strong>Гурт "SoundWave"</strong> – відомий своїми
+                            енергійними виступами та хітами, що підкорюють
+                            танцполи по всій країні.</p>
+                    </div>
+                    <div class="performer">
+                        <img src="./pictures/lev.jpg"
+                            alt="Солістка Марія Левченко" />
+                        <p><strong>Солістка Марія Левченко</strong> – голос,
+                            який здатен передати найтонші емоції, з виконанням
+                            авторських композицій та каверів світових хітів.</p>
+                    </div>
+                    <div class="performer">
+                        <img src="./pictures/dj.jpg" alt="DJ MixMaster" />
+                        <p><strong>DJ MixMaster</strong> – створить неповторну
+                            атмосферу сучасного електронного звучання між
+                            виступами живих виконавців.</p>
+                    </div>
+                </div>
+
+                <p>У програмі концерту: вечір живої музики з інтерактивним шоу,
+                    спеціальні гості, сюрпризи та конкурс для глядачів. Не
+                    пропустіть шанс зануритися у світ музики, драйву та
+                    позитивних емоцій!</p>
+                <p><strong>Дата:</strong> 25 березня 2025 року</p>
+                <p><strong>Місце:</strong> Концертна зала "Україна", м. Київ</p>
+            </section>
+            <section id="tickets">
+                <h2>Квитки</h2>
+                <p>Виберіть тип квитка та заповніть форму бронювання:</p>
+                <form action="/submit-ticket" method="post">
+                    <label for="ticket-type">Тип квитка:</label>
+                    <select id="ticket-type" name="ticket-type" required>
+                        <option value="standard">Стандартний - 500 грн</option>
+                        <option value="vip">VIP - 1000 грн</option>
+                    </select>
+                    <label for="name">Ваше ім'я:</label>
+                    <input type="text" id="name" placeholder="Введіть ваше ім'я"
+                        required>
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email"
+                        placeholder="example@gmail.com">
+
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="+380123456789" required>
+
+                    <button type="submit">Забронювати</button>
+                </form>
+            </section>
+            <section id="contact">
+                <h2>Контакти</h2>
+                <p>Зв’яжіться з нами, якщо маєте запитання:</p>
+                <address>
+                    <p>Email: <a href="mailto:info@tickets.ua"></a></p>
+                    <p>Телефон: <a href="tel:+380987654321"></a></p>
+                </address>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Бронювання квитків. Усі права захищено.</p>
+        </footer>
+
+        <script src="./script.js"></script>
+    </body>
+</html>
